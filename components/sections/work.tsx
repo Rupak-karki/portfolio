@@ -24,7 +24,16 @@ export function Work() {
               data-reveal
               style={{ '--d': index } as CSSProperties}
             >
-              <div className="project-card" data-tilt data-spotlight data-cursor-label="View">
+              < a
+                className="project-card"
+                href={project.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${project.linkLabel}: ${project.title}`}
+                data-tilt
+                data-spotlight
+                data-cursor-label="View"
+              >
                 <div className="project-media">
                   <Image
                     src={project.image}
@@ -47,11 +56,11 @@ export function Work() {
                     <p>{project.story}</p>
                   </div>
                   <span className="project-cta">
-                    Case study coming soon
+                    {project.linkLabel}
                     <ArrowUpRight size={16} aria-hidden="true" />
                   </span>
                 </div>
-              </div>
+              </a>
             </article>
           ))}
         </div>

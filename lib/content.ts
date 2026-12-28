@@ -42,6 +42,8 @@ export type Project = {
   story: string
   image: string
   alt: string
+  href: string
+  linkLabel: string
 }
 
 export const projects: Project[] = [
@@ -54,6 +56,8 @@ export const projects: Project[] = [
     story: 'ServiceLink is a web platform designed to help customers discover local service providers through an organized digital platform.\n\nI developed the application using Python and Django, structuring it around three primary user roles: customers, service providers and administrators. The project focuses on organizing their respective workflows and building a foundation for service discovery and management.\n\nKey areas\n- Customer, provider and administrator roles.\n- Backend application structure using Django.\n- Service discovery and role-specific workflows.\nPython · Django · HTML · CSS · Bootstrap',
     image: '/work/meridian.png',
     alt: 'A matte black monolith floating in darkness, lit by a thin indigo rim light.',
+    href: 'https://king00.pythonanywhere.com/',
+    linkLabel: 'Visit live project',
   },
   {
     index: '02',
@@ -64,6 +68,8 @@ export const projects: Project[] = [
     story: 'A C++ inventory management application developed with a console based interface.\n\nThe application focuses on essential inventory and purchasing operations, including adding products, viewing inventory, searching items, processing purchases, maintaining purchase history and identifying expiry-related information.\n\nKey areas\n- Inventory management.\n- Product search and purchase workflows.\n- Purchase history.\n- Expiry indicators and billing.\n-Shows inventory alerts like low quality, expiry coming soon, etc.',
     image: '/work/lattice.png',
     alt: 'A delicate geometric lattice of glowing lines receding into dark space.',
+    href: 'https://github.com/Rupak-karki/cpp-inventory-management-system',
+    linkLabel: 'View on GitHub',
   },
   {
     index: '03',
@@ -74,6 +80,8 @@ export const projects: Project[] = [
     story: 'Working is in progress.',
     image: '/work/horizon.png',
     alt: 'A dark planetary horizon with a thin luminous indigo atmosphere at dawn.',
+    href: '#',
+    linkLabel: 'Coming soon',
   },
 ]
 
